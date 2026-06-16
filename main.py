@@ -1,4 +1,4 @@
-"""VRAMatch — entry point."""
+"""VRAMatch — Info Security Solution. Entry point."""
 
 from src.ui.app import run
 

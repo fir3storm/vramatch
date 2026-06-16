@@ -2,6 +2,8 @@
 
 **Match the right local LLM to your hardware.**
 
+> **Created by Abhirup Guha** · Info Security Solution
+
 VRAMatch is a Windows desktop tool that scans your system — GPU, VRAM, RAM, CPU, and disk — then recommends the best local LLM models to host for coding, security audit, daily chat, reasoning, vision, and RAG workloads.
 
 No cloud. No guesswork. Just hardware-aware model picks with quantization guidance.
@@ -98,3 +100,7 @@ tests/                  # Unit tests
 ## License
 
 MIT
+
+---
+
+**VRAMatch** · Created by **Abhirup Guha**, Info Security Solution
